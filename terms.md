@@ -1,0 +1,1 @@
+The app is provided as is, for JJ Ecommerce's own use. You agree to post only content you have rights to and that follows TikTok's Community Guidelines and Terms of Service. We may change these terms. Contact: jjtiktok387@gmail.com.
